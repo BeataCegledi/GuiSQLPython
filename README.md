@@ -1,48 +1,48 @@
-#  GUI Teilnehmerliste  tkinter + SQLite
+# GUI Teilnehmerliste – tkinter + SQLite
 
-> Grafische Teilnehmerverwaltung mit persistenter SQLite-Datenbank  entwickelt im Rahmen der Berufsschulausbildung zur Fachinformatikerin Anwendungsentwicklung.
+> Grafische Teilnehmerverwaltung mit persistenter SQLite-Datenbank — entwickelt im Rahmen der Berufsschulausbildung zur Fachinformatikerin Anwendungsentwicklung.
 
-##  Projektbeschreibung
+## Projektbeschreibung
 
-Dieses Projekt zeigt eine einfache GUI-Anwendung zur Verwaltung einer Teilnehmerliste. Namen knnen ber ein Eingabefeld gespeichert und angezeigt werden. Die Daten werden in einer SQLite-Datenbank dauerhaft gespeichert und beim nchsten Programmstart automatisch wieder geladen  die Liste bleibt also auch nach dem Schlieen des Programms erhalten.
+Dieses Projekt zeigt eine einfache GUI-Anwendung zur Verwaltung einer Teilnehmerliste. Namen können über ein Eingabefeld gespeichert und angezeigt werden. Die Daten werden in einer SQLite-Datenbank dauerhaft gespeichert und beim nächsten Programmstart automatisch wieder geladen — die Liste bleibt also auch nach dem Schließen des Programms erhalten.
 
-##  Funktionsumfang
+## Funktionsumfang
 
 ### Eingaben
-- Name ber ein Texteingabefeld eingeben
+- Name über ein Texteingabefeld eingeben
 
 ### Aktionen
-| Schaltflche | Funktion |
+| Schaltfläche | Funktion |
 |---|---|
 | Speichern | Name wird in die Datenbank geschrieben und in der Liste angezeigt |
-| Alles lschen | Alle Eintrge aus der Anzeige UND der Datenbank werden gelscht |
+| Alles löschen | Alle Einträge aus der Anzeige UND der Datenbank werden gelöscht |
 
 ### Ausgabe
 - Liste aller gespeicherten Namen im Textfeld
-- Beim Programmstart: automatisches Laden aller vorhandenen Eintrge aus der Datenbank
+- Beim Programmstart: automatisches Laden aller vorhandenen Einträge aus der Datenbank
 
-##  Verwendete Python-Konzepte
+## Verwendete Python-Konzepte
 
 | Konzept | Anwendung im Projekt |
 |---|---|
 | `tkinter` | GUI-Fenster, Labels, Entry, Button, Text-Widget |
-| `sqlite3` | Datenbankverbindung, Tabelle erstellen, Daten speichern/lschen/laden |
+| `sqlite3` | Datenbankverbindung, Tabelle erstellen, Daten speichern/löschen/laden |
 | `CREATE TABLE IF NOT EXISTS` | Tabelle wird nur angelegt wenn sie noch nicht existiert |
-| `AUTOINCREMENT` | Primrschlssel wird automatisch vergeben |
-| Parameterized Query `(?)` | Sicheres Einfgen von Werten (verhindert SQL-Injection) |
+| `AUTOINCREMENT` | Primärschlüssel wird automatisch vergeben |
+| Parameterized Query `(?)` | Sicheres Einfügen von Werten (verhindert SQL-Injection) |
 | Funktionen (`def`) | `speichern()`, `loeschen()`, `laden()` kapseln die Logik |
 | `.pack()` mit `pady` | Layout-Management der GUI-Elemente |
-| `cursor.fetchall()` | Alle Datenbankeintrge auf einmal abrufen |
+| `cursor.fetchall()` | Alle Datenbankeinträge auf einmal abrufen |
 
-##  Ausfhren
+## Ausführen
 
 ```bash
 python GuiSQLPythonAufgabe.py
 ```
 
-> **Voraussetzungen:** Python 3.x  Keine externen Bibliotheken ntig (tkinter und sqlite3 sind in Python enthalten)
+> **Voraussetzungen:** Python 3.x — Keine externen Bibliotheken nötig (tkinter und sqlite3 sind in Python enthalten)
 
-##  ber die Entwicklerin
+## Über die Entwicklerin
 
-Dieses Projekt entstand als bungsaufgabe in der Berufsschule.  
-Es zeigt meine Fhigkeit, eine grafische Benutzeroberflche mit tkinter zu erstellen und diese mit einer SQLite-Datenbank zu verbinden  inkl. persistenter Datenspeicherung, Datenbankoperationen (INSERT, SELECT, DELETE) und sauberem GUI-Layout.
+Dieses Projekt entstand als Übungsaufgabe in der Berufsschule.  
+Es zeigt meine Fähigkeit, eine grafische Benutzeroberfläche mit tkinter zu erstellen und diese mit einer SQLite-Datenbank zu verbinden — inkl. persistenter Datenspeicherung, Datenbankoperationen (INSERT, SELECT, DELETE) und sauberem GUI-Layout.
